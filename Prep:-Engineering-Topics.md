@@ -22,8 +22,6 @@ This is a good place to make sure all your variables are named with long meaning
 
 As much as 70% of our time should be spent in steps 1-3.
 
-# How to think like a programmer
-
 
 
 
