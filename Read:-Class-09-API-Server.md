@@ -15,6 +15,18 @@ We can also run middleware on every request
 ```
 app.use(getZip)
 ```
+### `router.param(name, callback)`
+Adds callback triggers to route parameters, where `name` is the name of the parameter and `callback` is the callback function.
+
+* callback parameters:
+1. `req`, the request object
+1. `res`, the response object
+1. `next`, indicating the next middleware function
+1. The value of the `name` parameter
+1. The name of the parameter
+* can be used to load models, provide validation
+* local to its defined router, not inherited
+* called only once in a request-response cycle
 
 ## Sub Documents in Mongoose
 
