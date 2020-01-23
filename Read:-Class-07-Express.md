@@ -48,14 +48,13 @@ Sends Headers:
 
 # CRUD Operations with REST and Express
 
-### CREATE
-`app.post('/resource')`
-### READ
-`app.get('/resource')`
-### UPDATE
-`app.put('/resource/:id')`
-### DESTROY
-`app.get('/resource/:id')`
+| Operation | Route |
+| --- | --- |
+| CREATE | `app.post('/resource')`|
+| READ | `app.get('/resource')` |
+| UPDATE | `app.put('/resource/:id')` |
+| DESTROY | `app.get('/resource/:id')` |
+
 
 # Server Testing
 
