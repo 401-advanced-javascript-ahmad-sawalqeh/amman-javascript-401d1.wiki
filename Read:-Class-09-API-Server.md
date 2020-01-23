@@ -24,27 +24,27 @@ Mongoose is a schema driven ORM, which gives us the opportunity to provide struc
 
 Mongoose has 4 types of middleware: document middleware, model middleware, aggregate middleware, and query middleware.In document middleware functions, this refers to the document.
 
-* validate
-* save
-* remove
-* updateOne
-* deleteOne
-* init (note: init hooks are synchronous)
+* [validate](https://mongoosejs.com/docs/api/document.html#document_Document-validate)
+* [save](https://mongoosejs.com/docs/api/model.html#model_Model-save)
+* [remove](https://mongoosejs.com/docs/api/model.html#model_Model-remove)
+* [updateOne](https://mongoosejs.com/docs/api/document.html#document_Document-updateOne)
+* [deleteOne](https://mongoosejs.com/docs/api/model.html#model_Model-deleteOne)
+* [init](https://mongoosejs.com/docs/api/document.html#document_Document-init)(note: init hooks are synchronous)
 
 Query middleware is supported for the following Model and Query functions. In query middleware functions, this refers to the query.
 
-* count
-* deleteMany
-* deleteOne
-* find
-* findOne
-* findOneAndDelete
-* findOneAndRemove
-* findOneAndUpdate
-* remove
-* update
-* updateOne
-* updateMany
+* [count](https://mongoosejs.com/docs/api.html#query_Query-count)
+* [deleteMany](https://mongoosejs.com/docs/api.html#query_Query-deleteMany)
+* [deleteOne](https://mongoosejs.com/docs/api.html#query_Query-deleteOne)
+* [find](https://mongoosejs.com/docs/api.html#query_Query-find)
+* [findOne](https://mongoosejs.com/docs/api.html#query_Query-findOne)
+* [findOneAndDelete](https://mongoosejs.com/docs/api.html#query_Query-findOneAndDelete)
+* [findOneAndRemove](https://mongoosejs.com/docs/api.html#query_Query-findOneAndRemove)
+* [findOneAndUpdate](https://mongoosejs.com/docs/api.html#query_Query-findOneAndUpdate)
+* [remove](https://mongoosejs.com/docs/api.html#model_Model.remove)
+* [update](https://mongoosejs.com/docs/api.html#query_Query-update)
+* [updateOne](https://mongoosejs.com/docs/api.html#query_Query-updateOne)
+* [updateMany](https://mongoosejs.com/docs/api.html#query_Query-updateMany)
 
 
 
