@@ -63,11 +63,10 @@ RESTful Endpoint: `http://api.server.com/api/v1/people`
 * `/people/12345` - A more specific resource: The person with id 12345
 
 | REST Method| CRUD Operation | Function |
-| --- | --- |
+| --- | --- | --- |
 | GET | READ | Retrieve 1 or More Records |
 | POST | Create | Create a new record |
-| PUT | UPDATE | Update a record through replacement (Put it back)
- |
+| PUT | UPDATE | Update a record through replacement (Put it back) |
 | PATCH| UPDATE | Update a record (just the parts that changed) |
 | DELETE | Delete | Remove a record |
 
