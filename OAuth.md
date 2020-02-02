@@ -8,7 +8,7 @@ Standardized workflow for authentication as a service
 * Resource Owner: User who wants to access resources user
 
 ## Authentication Flow
-2. Link to Auth Service
+1. Link to Auth Service
 * Client -> Auth
 2. Redirect to specified query (Auth Code)
 * Auth -> API
