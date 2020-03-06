@@ -24,5 +24,15 @@ A `pair (x,y)` is referred to as an edge, which communicates that the `x vertex`
 * **Cyclic:** A graph is cyclic if the graph comprises a path that starts from a vertex and ends at the same vertex. That path is called a cycle. An acyclic graph is a graph that has no cycle.<br>
 
 
+## Types of Graph Representations:
+
+### 1. Adjacency List:
+To create an Adjacency list, an array of lists is used. The size of the array is equal to the number of nodes.<br>
+A single index, array[i] represents the list of nodes adjacent to the ith node.
+![]()
+
+### 2. Adjacency Matrix:
+An Adjacency Matrix is a 2D array of size V x V where V is the number of nodes in a graph. A slot matrix[i][j] = 1 indicates that there is an edge from node i to node j.<br>
+![]()
 
 
