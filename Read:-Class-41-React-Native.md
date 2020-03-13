@@ -1,7 +1,7 @@
 # React Native
 
 React Native is like React, but it uses native components instead of web components as building blocks.
-```
+```Javascript
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
 
